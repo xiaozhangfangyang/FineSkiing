@@ -14,6 +14,7 @@ Datasets for aerial skiing action quality assessment and tracking.
 FineSkiing contains 600 aerial skiing jumps (465 training, 135 test).
 
 - [HyperAQA](https://github.com/xiaozhangfangyang/HyperAQA) provides the training and evaluation code for HyperAQA-V and HyperAQA-VL.
+- Raw video frames (`FineSkiing_frames.zip`) · [Baidu Netdisk](https://pan.baidu.com/s/1D08LqU0x8xPpdgRkAMxoeg?pwd=cnbk) · Extraction code `cnbk`
 - Precomputed features and labels (`FineSkiing.npz`) · [Baidu Netdisk](https://pan.baidu.com/s/1IaI8ZhfQY-xqiDTcWfx5Qg?pwd=wu63) · Extraction code `wu63`
 - HyperAQA-V and HyperAQA-VL weights (`weights.zip`) · [Baidu Netdisk](https://pan.baidu.com/s/1w97QYxDq9RSpju0itywIrQ?pwd=yg98) · Extraction code `yg98`
 - FineSkiing annotations will be released after acceptance.
