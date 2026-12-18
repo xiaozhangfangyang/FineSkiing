@@ -1,5 +1,7 @@
 # FineSkiing
-Code and data for the project **FineSkiing**
+Datasets for aerial skiing action quality assessment and tracking.
+
+[For noncommercial academic research only.](LICENSE)
 
 ## :dart: Updates
 - :white_check_mark: **2025.11.20** – SkiTrack Dataset Added
@@ -9,8 +11,10 @@ Code and data for the project **FineSkiing**
   [Baidu Drive](https://pan.baidu.com/s/1AwjCBfrFJioJYMjx_CMqjA) (code: `l7it`)
 
 ## :innocent: FineSkiing Dataset
-- **Full Dataset**:  
-  After Acceptance
+FineSkiing contains 600 aerial skiing jumps (465 training, 135 test).
+
+- [HyperAQA](https://github.com/xiaozhangfangyang/HyperAQA) provides the training and evaluation code for HyperAQA-V and HyperAQA-VL.
+- FineSkiing annotations and precomputed features will be released after acceptance.
 
 ## 🙏 Acknowledgements
 
@@ -39,3 +43,4 @@ If you find our work useful, please consider citing:
   journal = {arxiv},
   year    = {2025}
 }
+```
